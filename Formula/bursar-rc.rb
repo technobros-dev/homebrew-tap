@@ -1,29 +1,29 @@
-# Written by the CLI's release workflow for cli/v0.1.0-rc.13. Do not edit it by hand.
+# Written by the CLI's release workflow for cli/v0.1.0-rc.14. Do not edit it by hand.
 class BursarRc < Formula
   desc "Remote CLI for the Bursar admin API"
   homepage "https://github.com/technobros-dev/bursar"
-  version "0.1.0-rc.13"
+  version "0.1.0-rc.14"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/technobros-dev/homebrew-tap/releases/download/cli/v0.1.0-rc.13/bursar_0.1.0-rc.13_darwin_arm64.tar.gz"
-      sha256 "79a4ab3e839790c8bd6644d41582b38f0b2babb81b2e9fed85b7f83ad4d5ea6c"
+      url "https://github.com/technobros-dev/homebrew-tap/releases/download/cli/v0.1.0-rc.14/bursar_0.1.0-rc.14_darwin_arm64.tar.gz"
+      sha256 "1eac74516c6f03b9f5bf9860917870da468cc4ca0bf3cba037e4e89e4f51804d"
     end
     on_intel do
-      url "https://github.com/technobros-dev/homebrew-tap/releases/download/cli/v0.1.0-rc.13/bursar_0.1.0-rc.13_darwin_amd64.tar.gz"
-      sha256 "38d720a952d9a40f59c45b651ca1fc33614ee4c3732ba8918d9b35025ffd106f"
+      url "https://github.com/technobros-dev/homebrew-tap/releases/download/cli/v0.1.0-rc.14/bursar_0.1.0-rc.14_darwin_amd64.tar.gz"
+      sha256 "476d8571e2ce889ae487f86e26d93abdeeb3cf9941b55a06ab0f513a5759fed5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/technobros-dev/homebrew-tap/releases/download/cli/v0.1.0-rc.13/bursar_0.1.0-rc.13_linux_arm64.tar.gz"
-      sha256 "2f06d3fa16a5f9b0ea746365d51f061936bf413d17c71174e2e8e8a250e90db4"
+      url "https://github.com/technobros-dev/homebrew-tap/releases/download/cli/v0.1.0-rc.14/bursar_0.1.0-rc.14_linux_arm64.tar.gz"
+      sha256 "e83bb07c250b5b3e73051ca758c0e449be986fbb8941f438e9b92d84ce5e0583"
     end
     on_intel do
-      url "https://github.com/technobros-dev/homebrew-tap/releases/download/cli/v0.1.0-rc.13/bursar_0.1.0-rc.13_linux_amd64.tar.gz"
-      sha256 "40ec2f729dd6eafd6c70ebfb1d5b9dae18c2fb136d597f4e5b5c97c93aa0a316"
+      url "https://github.com/technobros-dev/homebrew-tap/releases/download/cli/v0.1.0-rc.14/bursar_0.1.0-rc.14_linux_amd64.tar.gz"
+      sha256 "ed85bbec0d9c8fa65ab5867eff17f6aacff0636b649872d59320cf32012abe59"
     end
   end
 
